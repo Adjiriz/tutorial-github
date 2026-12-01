@@ -2,7 +2,7 @@
 
 
 def sapa_pengguna():
-    print("=== Kalkulator Sederhana DDP1 ===")
+    print("=== Kalkulator Sederhana DDP1 MANTAP===")
     print("Selamat datang di program latihan Git!")
 
 
